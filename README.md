@@ -34,7 +34,7 @@ This is an independent redesign concept and has not been officially launched or 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/MotheoKekana/Coach-Floyd-s-Website.git
+   git clone https://github.com/MotheoKekana/coach-floyd-website.git
    ```
 
 2. Open the project folder in Visual Studio Code.
